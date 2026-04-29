@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "105169976626",
+    "firebase_url": "https://tfacs-iot-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tfacs-iot",
+    "storage_bucket": "tfacs-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105169976626:android:b213e153b63096897e2b2b",
+        "android_client_info": {
+          "package_name": "com.example.tfacs_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdX7TOyRpWpcIg-VX8Md32YhXfmXSx2BU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105169976626:android:64e77fd3b6fb3e7f7e2b2b",
+        "android_client_info": {
+          "package_name": "com.example.tfacs_fyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdX7TOyRpWpcIg-VX8Md32YhXfmXSx2BU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
